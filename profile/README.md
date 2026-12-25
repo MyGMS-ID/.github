@@ -14,6 +14,10 @@
   <a href="https://gms.net.id/dukungan">Bantuan pelanggan</a>
 </p>
 
+<p align="center">
+  <a href="https://apps.apple.com/id/app/mygms/id6468354205"><img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/id-id?size=250x83" alt="Unduh MyGMS di App Store" height="40"></a>
+</p>
+
 ## Kelola layanan internet Anda dengan MyGMS
 
 Kami mengembangkan **MyGMS** agar pelanggan GMS dapat memeriksa koneksi, langganan, dan pembayaran melalui aplikasi atau [portal pelanggan](https://klien.gms.net.id/).
