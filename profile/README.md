@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(max-width: 480px)" srcset="https://raw.githubusercontent.com/MyGMS-ID/.github/main/profile/mygms-mobile.jpg">
-    <img src="https://raw.githubusercontent.com/MyGMS-ID/.github/main/profile/mygms-desktop.jpg" alt="MyGMS — Your Unlimited IT Partner · gms.net.id" width="100%">
+    <source media="(max-width: 480px)" srcset="https://raw.githubusercontent.com/MyGMS-ID/.github/main/profile/mygms-indonesia-mobile.jpg">
+    <img src="https://raw.githubusercontent.com/MyGMS-ID/.github/main/profile/mygms-indonesia-desktop.jpg" alt="MyGMS — Your Unlimited IT Partner · gms.net.id · Ilustrasi jaringan serat optik dan nirkabel pada peta Indonesia" width="100%">
   </picture>
 </p>
 
