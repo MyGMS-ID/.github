@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://avatars.githubusercontent.com/u/372630771?v=4&amp;s=192" alt="Logo GMS" width="96" height="96">
+  <img src="https://raw.githubusercontent.com/MyGMS-ID/.github/main/profile/mygms-banner.png" alt="MyGMS — Internet untuk Ciamis · gms.net.id" width="100%">
 </p>
 
 <h1 align="center">PT. Galuh Multidata Solution</h1>
