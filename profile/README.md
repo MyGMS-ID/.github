@@ -24,10 +24,15 @@
 
 ## Layanan internet GMS
 
-- **Fiber optik** menghubungkan lokasi Anda ke jaringan GMS melalui kabel serat optik.
-- **Wireless** menggunakan sambungan radio antara antena di lokasi Anda dan titik akses GMS.
+<p><img src="https://raw.githubusercontent.com/MyGMS-ID/.github/main/profile/fiber.svg" width="52" height="52" align="left" alt="">
+<strong>Fiber Optik</strong><br>
+Kabel serat optik menghubungkan lokasi Anda langsung ke jaringan GMS.</p>
 
-Untuk mengetahui pilihan yang tersedia di lokasi Anda, [hubungi tim GMS](https://gms.net.id/dukungan).
+<p><img src="https://raw.githubusercontent.com/MyGMS-ID/.github/main/profile/wireless.svg" width="52" height="52" align="left" alt="">
+<strong>Wireless</strong><br>
+Antena di lokasi Anda terhubung ke titik akses GMS melalui sinyal radio.</p>
+
+[**Cek ketersediaan layanan di lokasi Anda →**](https://gms.net.id/dukungan)
 
 ## Kelola layanan internet Anda dengan MyGMS
 
