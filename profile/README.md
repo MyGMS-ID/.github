@@ -52,16 +52,23 @@ Cek tagihan dan riwayat pembayaran.</p>
 
 ## Butuh bantuan?
 
-Jika koneksi bermasalah atau ada pertanyaan tentang tagihan, kunjungi [halaman dukungan](https://gms.net.id/dukungan) atau kirim email ke [cs@gms.net.id](mailto:cs@gms.net.id).
+<p><img src="https://raw.githubusercontent.com/MyGMS-ID/.github/main/profile/dukungan.svg" width="52" height="52" align="left" alt="">
+<strong><a href="https://gms.net.id/dukungan">Bantuan pelanggan</a></strong><br>
+Laporkan gangguan atau tanyakan tagihan Anda.</p>
+
+<p><img src="https://raw.githubusercontent.com/MyGMS-ID/.github/main/profile/email.svg" width="52" height="52" align="left" alt="">
+<strong>Email GMS</strong><br>
+<a href="mailto:cs@gms.net.id">cs@gms.net.id</a></p>
 
 > **Jaga privasi Anda.** Jangan unggah nomor pelanggan atau bukti pembayaran di ruang publik GitHub. Jangan pernah membagikan kata sandi atau kode OTP kepada siapa pun.
 
 ---
 
+<h3 align="center">Ikuti GMS</h3>
+
 <p align="center">
-  <strong>Ikuti GMS</strong> ·
-  <a href="https://www.instagram.com/galuhmultidata/">Instagram</a> ·
-  <a href="https://www.facebook.com/galuhmultidata/">Facebook</a> ·
-  <a href="https://www.tiktok.com/@gms.net.id">TikTok</a> ·
-  <a href="https://www.youtube.com/@GaluhMultidataSolution">YouTube</a>
+  <a href="https://www.instagram.com/galuhmultidata/" title="Instagram GMS"><img src="https://raw.githubusercontent.com/MyGMS-ID/.github/main/profile/instagram.svg" width="44" height="44" alt="Instagram"></a>&nbsp;
+  <a href="https://www.facebook.com/galuhmultidata/" title="Facebook GMS"><img src="https://raw.githubusercontent.com/MyGMS-ID/.github/main/profile/facebook.svg" width="44" height="44" alt="Facebook"></a>&nbsp;
+  <a href="https://www.tiktok.com/@gms.net.id" title="TikTok GMS"><img src="https://raw.githubusercontent.com/MyGMS-ID/.github/main/profile/tiktok.svg" width="44" height="44" alt="TikTok"></a>&nbsp;
+  <a href="https://www.youtube.com/@GaluhMultidataSolution" title="YouTube GMS"><img src="https://raw.githubusercontent.com/MyGMS-ID/.github/main/profile/youtube.svg" width="44" height="44" alt="YouTube"></a>
 </p>
