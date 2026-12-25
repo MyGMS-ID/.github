@@ -35,5 +35,7 @@ Jika koneksi bermasalah atau ada pertanyaan tentang tagihan, kunjungi [halaman d
 <p align="center">
   <strong>Ikuti GMS</strong> ·
   <a href="https://www.instagram.com/galuhmultidata/">Instagram</a> ·
-  <a href="https://www.facebook.com/galuhmultidata/">Facebook</a>
+  <a href="https://www.facebook.com/galuhmultidata/">Facebook</a> ·
+  <a href="https://www.tiktok.com/@gms.net.id">TikTok</a> ·
+  <a href="https://www.youtube.com/@GaluhMultidataSolution">YouTube</a>
 </p>
