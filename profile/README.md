@@ -1,13 +1,39 @@
-# PT. Galuh Multidata Solution
+<p align="center">
+  <img src="https://avatars.githubusercontent.com/u/372630771?v=4&amp;s=192" alt="Logo GMS" width="96" height="96">
+</p>
 
-Kami menyediakan layanan internet di Ciamis, Jawa Barat, dan mengembangkan **MyGMS** untuk membantu pelanggan mengelola layanan mereka.
+<h1 align="center">PT. Galuh Multidata Solution</h1>
 
-## MyGMS
+<p align="center">
+  Penyedia layanan internet di Ciamis, Jawa Barat, Indonesia
+</p>
 
-Melalui portal pelanggan dan aplikasi MyGMS, pelanggan dapat memantau status koneksi, melihat rincian langganan, serta memeriksa tagihan dan riwayat pembayaran.
+<p align="center">
+  <a href="https://gms.net.id"><strong>Buka MyGMS</strong></a> ·
+  <a href="https://gms.net.id/faq">Pertanyaan umum</a> ·
+  <a href="https://gms.net.id/dukungan">Bantuan pelanggan</a>
+</p>
 
-## Layanan pelanggan
+## Kelola layanan internet Anda dengan MyGMS
 
-Kunjungi [gms.net.id](https://gms.net.id) untuk informasi layanan atau hubungi [cs@gms.net.id](mailto:cs@gms.net.id) untuk mendapatkan bantuan.
+Kami mengembangkan **MyGMS** agar pelanggan GMS dapat memeriksa koneksi, langganan, dan pembayaran melalui aplikasi atau [portal pelanggan](https://klien.gms.net.id/).
 
-Demi keamanan, jangan mencantumkan nomor pelanggan, kata sandi, kode OTP, atau bukti pembayaran di ruang publik GitHub.
+| Menu | Yang bisa Anda periksa |
+| --- | --- |
+| **Koneksi** | Status koneksi internet Anda saat ini |
+| **Layanan** | Rincian paket internet yang Anda gunakan |
+| **Tagihan** | Tagihan dan riwayat pembayaran Anda |
+
+## Butuh bantuan?
+
+Jika koneksi bermasalah atau ada pertanyaan tentang tagihan, kunjungi [halaman dukungan](https://gms.net.id/dukungan) atau kirim email ke [cs@gms.net.id](mailto:cs@gms.net.id).
+
+> **Jaga privasi Anda.** Jangan unggah nomor pelanggan atau bukti pembayaran di ruang publik GitHub. Jangan pernah membagikan kata sandi atau kode OTP kepada siapa pun.
+
+---
+
+<p align="center">
+  <strong>Ikuti GMS</strong> ·
+  <a href="https://www.instagram.com/galuhmultidata/">Instagram</a> ·
+  <a href="https://www.facebook.com/galuhmultidata/">Facebook</a>
+</p>
