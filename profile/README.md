@@ -8,7 +8,8 @@
 <h1 align="center">PT. Galuh Multidata Solution</h1>
 
 <p align="center">
-  Penyedia layanan internet di Ciamis, Jawa Barat, Indonesia
+  <strong>Your Unlimited IT Partner</strong><br>
+  Layanan internet fiber optik dan wireless di Ciamis, Jawa Barat, Indonesia
 </p>
 
 <p align="center">
@@ -20,6 +21,13 @@
 <p align="center">
   <a href="https://apps.apple.com/id/app/mygms/id6468354205"><img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/id-id?size=250x83" alt="Unduh MyGMS di App Store" height="40"></a>
 </p>
+
+## Layanan internet GMS
+
+- **Fiber optik** menghubungkan lokasi Anda ke jaringan GMS melalui kabel serat optik.
+- **Wireless** menggunakan sambungan radio antara antena di lokasi Anda dan titik akses GMS.
+
+Untuk mengetahui pilihan yang tersedia di lokasi Anda, [hubungi tim GMS](https://gms.net.id/dukungan).
 
 ## Kelola layanan internet Anda dengan MyGMS
 
