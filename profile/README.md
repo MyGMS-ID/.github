@@ -52,11 +52,11 @@ Cek tagihan dan riwayat pembayaran.</p>
 
 ## Butuh bantuan?
 
-<p><img src="https://raw.githubusercontent.com/MyGMS-ID/.github/main/profile/dukungan.svg" width="52" height="52" align="left" alt="">
+<p><a href="https://gms.net.id/dukungan"><img src="https://raw.githubusercontent.com/MyGMS-ID/.github/main/profile/dukungan.svg" width="52" height="52" align="left" alt="Hubungi dukungan"></a>
 <strong><a href="https://gms.net.id/dukungan">Bantuan pelanggan</a></strong><br>
-Laporkan gangguan atau tanyakan tagihan Anda.</p>
+Laporkan gangguan atau tanya tagihan.</p>
 
-<p><img src="https://raw.githubusercontent.com/MyGMS-ID/.github/main/profile/email.svg" width="52" height="52" align="left" alt="">
+<p><a href="mailto:cs@gms.net.id"><img src="https://raw.githubusercontent.com/MyGMS-ID/.github/main/profile/email.svg" width="52" height="52" align="left" alt="Kirim email"></a>
 <strong>Email GMS</strong><br>
 <a href="mailto:cs@gms.net.id">cs@gms.net.id</a></p>
 
