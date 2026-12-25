@@ -36,13 +36,19 @@ Antena di lokasi Anda terhubung ke titik akses GMS melalui sinyal radio.</p>
 
 ## Kelola layanan internet Anda dengan MyGMS
 
-Kami mengembangkan **MyGMS** agar pelanggan GMS dapat memeriksa koneksi, langganan, dan pembayaran melalui aplikasi atau [portal pelanggan](https://klien.gms.net.id/).
+Gunakan aplikasi **MyGMS** atau [portal pelanggan](https://klien.gms.net.id/) untuk mengakses tiga menu berikut.
 
-| Menu | Yang bisa Anda periksa |
-| --- | --- |
-| **Koneksi** | Status koneksi internet Anda saat ini |
-| **Layanan** | Rincian paket internet yang Anda gunakan |
-| **Tagihan** | Tagihan dan riwayat pembayaran Anda |
+<p><img src="https://raw.githubusercontent.com/MyGMS-ID/.github/main/profile/koneksi.svg" width="52" height="52" align="left" alt="">
+<strong>Koneksi</strong><br>
+Pantau status koneksi internet Anda.</p>
+
+<p><img src="https://raw.githubusercontent.com/MyGMS-ID/.github/main/profile/layanan.svg" width="52" height="52" align="left" alt="">
+<strong>Layanan</strong><br>
+Lihat rincian paket internet Anda.</p>
+
+<p><img src="https://raw.githubusercontent.com/MyGMS-ID/.github/main/profile/tagihan.svg" width="52" height="52" align="left" alt="">
+<strong>Tagihan</strong><br>
+Cek tagihan dan riwayat pembayaran.</p>
 
 ## Butuh bantuan?
 
