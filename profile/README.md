@@ -20,6 +20,7 @@
 
 <p align="center">
   <a href="https://apps.apple.com/id/app/mygms/id6468354205"><img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/id-id?size=250x83" alt="Unduh MyGMS di App Store" height="40"></a>
+  <a href="https://play.google.com/store/apps/details?id=id.net.gms.app&amp;hl=id&amp;gl=ID"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/id_badge_web_generic.png" alt="Unduh MyGMS di Google Play" height="60"></a>
 </p>
 
 ## Layanan internet GMS
